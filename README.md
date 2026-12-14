@@ -6,8 +6,6 @@
 
 <h2>A passionate software developer who loves to create meaningful stuff</h2>
 
-- Currently working on web development and android app development.
-
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://linkedin.com/in/itzzharshil" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="itzzharshil" height="30" width="40" /></a>
